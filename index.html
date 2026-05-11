@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    
+    <h1>Titulo</h1>
     <nav class="menu">
         <ul>
             <li><a href="index.html">Home</a></li>
@@ -41,8 +41,29 @@
                     <h3>Tarjeta 3</h3>
                     <p>Texto descriptivo</p>
                 </div>
+
+                
+                <div class="tarjeta">
+                        <h2>Datos cargados desde javascript</h2>
+                        <img src="./imagenes/1.Los-Fundamentos-del-Desarrollo-Frontend-HTML-CSS-y-JavaScript-01.png" alt="">                        
+                        <h3 id="nombreProducto"></h3>
+                        <p id="descripcionProducto"></p>
+                        <p id="precioProducto"></p>
+                </div>
+
+                
+                    <div class="tarjeta">
+                        <h2>curso destacado</h2>
+                        <img src="./imagenes/1698604163003.png" alt="">
+                        <h3 id="tituloCurso"></h3>
+                            <p id="descripcionCurso"></p>
+                            <p id="precioCurso"></p>
+                            <p id="estadoCurso"></p>
+                    </div>
         </div>
-    </section>
+    </section>  
+
+    
 
     <section id="contacto">
         <h2>Contacto</h2>
@@ -52,8 +73,10 @@
             <input type="email" placeholder="Ingrese su email">
             <textarea placeholder="Ingrese un mensaje"></textarea>
             <button>Enviar</button>
+            <button type="button" id="boton">Enviar</button>
         </form>
     </section>
 
+<script src="script.js"></script>
 </body>
 </html>
